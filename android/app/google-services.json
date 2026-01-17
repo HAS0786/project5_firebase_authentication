@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1004834635536",
+    "project_id": "internshipproject-d9adb",
+    "storage_bucket": "internshipproject-d9adb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1004834635536:android:a829fcc71f87bb436fef95",
+        "android_client_info": {
+          "package_name": "com.example.project5_firebase_authentication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5gPhUUVqI-tc--IT9m4gvrZDbjgjuy1s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
